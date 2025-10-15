@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Stock Analyst</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#0b1220">
+</head>
+<body class="theme">
+  <div class="stars"></div>
+  <header class="hero">
+    <div class="logo-wrap">
+      <img src="logo.png" alt="Logo" class="logo" />
+      <h1 class="title">AI Stock Analyst</h1>
+      <p class="subtitle">Type a US stock name or ticker, get instant diagnostics.</p>
+    </div>
+
+    <div class="search-wrap">
+      <div class="search">
+        <input id="stockInput" type="text" autocomplete="off" placeholder="Enter stock name or ticker (e.g., AAPL, NVDA, TSLA)" />
+        <button id="analyzeBtn">Get Analysis</button>
+      </div>
+      <ul id="suggestList" class="suggest"></ul>
+      <p class="hint">We support all US-listed stocks. Suggestions appear as you type.</p>
+    </div>
+  </header>
+
+  <main class="content">
+    <section id="resultSection" class="result hidden">
+      <div class="result-inner">
+        <h2>Diagnostic & Investment Analysis</h2>
+        <div id="result" class="result-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div>Not financial advice. For research purposes only.</div>
+    <div><a href="/admin.html" class="admin-link">Admin</a></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
